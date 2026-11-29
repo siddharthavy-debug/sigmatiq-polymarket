@@ -1,7 +1,7 @@
 {
  "pinned": true,
  "list": "refresh",
- "updated": "2026-11-22T11:33:14.951315+00:00",
+ "updated": "2026-11-29T12:20:25.997349+00:00",
  "window_days": 7.0,
  "traders": [
   {
@@ -64,15 +64,6 @@
    "trades": 1104
   },
   {
-   "wallet": "0x18Cb7882094374f2ae1a3103c8633B92A6C8C427",
-   "name": "caffeine87",
-   "win_rate": 0.5037,
-   "avg_entry": 0.4555,
-   "margin": 0.0482,
-   "profit": 346.71,
-   "trades": 546
-  },
-  {
    "wallet": "0x3089fcF3fe5b67EC287654B4d627BCd1D51135E4",
    "name": "13897651",
    "win_rate": 0.5737,
@@ -81,16 +72,6 @@
    "edge_z": 2.54,
    "profit": 1460.69,
    "trades": 563
-  },
-  {
-   "wallet": "0xe3EeB127d5763a6E4aD597f773F9d259C94d5176",
-   "name": "0xe3EeB127d5763a6E4aD597f773F9d259C94d5176-1780742904507",
-   "win_rate": 0.611,
-   "avg_entry": 0.566,
-   "margin": 0.045,
-   "edge_z": 3.93,
-   "profit": 5801.36,
-   "trades": 928
   },
   {
    "wallet": "0x5C4600b33a02AdF80DD07D6853f0C59e8D9E753D",
@@ -110,6 +91,25 @@
    "margin": 0.0332,
    "profit": 4212.34,
    "trades": 1907
+  },
+  {
+   "wallet": "0x18Cb7882094374f2ae1a3103c8633B92A6C8C427",
+   "name": "caffeine87",
+   "win_rate": 0.5037,
+   "avg_entry": 0.4555,
+   "margin": 0.0482,
+   "profit": 346.71,
+   "trades": 546
+  },
+  {
+   "wallet": "0xe3EeB127d5763a6E4aD597f773F9d259C94d5176",
+   "name": "0xe3EeB127d5763a6E4aD597f773F9d259C94d5176-1780742904507",
+   "win_rate": 0.611,
+   "avg_entry": 0.566,
+   "margin": 0.045,
+   "edge_z": 3.93,
+   "profit": 5801.36,
+   "trades": 928
   }
  ]
 }
